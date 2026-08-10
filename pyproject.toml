@@ -1,0 +1,14 @@
+[project]
+name = "docling-rag-research"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "docling>=2.118.1",
+    "docling-core>=2.91.0",
+    "langchain-openai>=1.4.2",
+    "pgvector>=0.5.0",
+    "psycopg[binary]>=3.3.4",
+    "pydantic-settings>=2.15.0",
+    "python-dotenv>=1.2.2",
+    "tiktoken>=0.13.0",
+]

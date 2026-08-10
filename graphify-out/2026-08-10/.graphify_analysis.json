@@ -1,0 +1,167 @@
+{
+  "communities": {
+    "0": [
+      "hybridchunker",
+      "src_chunker",
+      "src_chunker_build_chunker",
+      "src_chunker_chunk",
+      "src_chunker_chunk_document",
+      "src_chunker_page_numbers",
+      "src_chunker_py_doclingdocument"
+    ],
+    "1": [
+      "any",
+      "connection",
+      "src_database",
+      "src_database_get_connection",
+      "src_database_insert_chunk"
+    ],
+    "2": [
+      "docchunk",
+      "path",
+      "src_document",
+      "src_document_convert",
+      "src_document_py_doclingdocument"
+    ],
+    "3": [
+      "basesettings",
+      "src_config",
+      "src_config_settings"
+    ],
+    "4": [
+      "chunk",
+      "src_main_main",
+      "src_main_print_preview"
+    ],
+    "5": [
+      "src_embeddings",
+      "src_embeddings_create_embedding",
+      "src_main"
+    ],
+    "6": [
+      "src_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.42857142857142855,
+    "1": 0.5,
+    "2": 0.6,
+    "3": 0.6666666666666666,
+    "4": 0.6666666666666666,
+    "5": 1.0,
+    "6": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_document_py_doclingdocument",
+      "label": "DoclingDocument",
+      "degree": 8
+    },
+    {
+      "id": "src_chunker_chunk_document",
+      "label": "chunk_document()",
+      "degree": 7
+    },
+    {
+      "id": "src_main_main",
+      "label": "main()",
+      "degree": 7
+    },
+    {
+      "id": "src_chunker_chunk",
+      "label": "Chunk",
+      "degree": 5
+    },
+    {
+      "id": "src_database_insert_chunk",
+      "label": "insert_chunk()",
+      "degree": 5
+    },
+    {
+      "id": "src_document_convert",
+      "label": "convert()",
+      "degree": 5
+    },
+    {
+      "id": "src_database_get_connection",
+      "label": "get_connection()",
+      "degree": 4
+    },
+    {
+      "id": "src_chunker_build_chunker",
+      "label": "_build_chunker()",
+      "degree": 3
+    },
+    {
+      "id": "src_chunker_page_numbers",
+      "label": "_page_numbers()",
+      "degree": 3
+    },
+    {
+      "id": "src_embeddings_create_embedding",
+      "label": "create_embedding()",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Chunk",
+      "target": "Chunk",
+      "source_files": [
+        "src/main.py",
+        "src/chunker.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `Chunk` unexpectedly reaches hub `Chunk`"
+    },
+    {
+      "source": "HybridChunker",
+      "target": "DoclingDocument",
+      "source_files": [
+        "src/chunker.py",
+        "src/document.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `HybridChunker` unexpectedly reaches hub `DoclingDocument`"
+    },
+    {
+      "source": "DoclingDocument",
+      "target": "DoclingDocument",
+      "source_files": [
+        "src/chunker.py",
+        "src/document.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `DoclingDocument` unexpectedly reaches hub `DoclingDocument`"
+    },
+    {
+      "source": "Chunk",
+      "target": "DoclingDocument",
+      "source_files": [
+        "src/chunker.py",
+        "src/document.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "DocChunk",
+      "target": "DoclingDocument",
+      "source_files": [
+        "src/chunker.py",
+        "src/document.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `DocChunk` unexpectedly reaches hub `DoclingDocument`"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

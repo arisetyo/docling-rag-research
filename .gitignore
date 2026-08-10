@@ -1,0 +1,24 @@
+.DS_Store
+
+.github/
+graphify-out/cache/
+
+.DS_Store
+
+.venv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+tests/__pycache__/

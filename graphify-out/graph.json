@@ -1,0 +1,811 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/__init__.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 6,
+      "norm_label": "__init__.py",
+      "id": "src_init"
+    },
+    {
+      "label": "chunker.py",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "chunker.py",
+      "id": "src_chunker"
+    },
+    {
+      "label": "Chunk",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "chunk",
+      "id": "src_chunker_chunk"
+    },
+    {
+      "label": "_build_chunker()",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_build_chunker()",
+      "id": "src_chunker_build_chunker"
+    },
+    {
+      "label": "HybridChunker",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "hybridchunker",
+      "id": "hybridchunker"
+    },
+    {
+      "label": "_page_numbers()",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "_page_numbers()",
+      "id": "src_chunker_page_numbers"
+    },
+    {
+      "label": "DocChunk",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "docchunk",
+      "id": "docchunk"
+    },
+    {
+      "label": "chunk_document()",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "chunk_document()",
+      "id": "src_chunker_chunk_document"
+    },
+    {
+      "label": "DoclingDocument",
+      "file_type": "code",
+      "source_file": "src/chunker.py",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "doclingdocument",
+      "id": "src_chunker_py_doclingdocument"
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "src/config.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "config.py",
+      "id": "src_config"
+    },
+    {
+      "label": "Settings",
+      "file_type": "code",
+      "source_file": "src/config.py",
+      "source_location": "L4",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "settings",
+      "id": "src_config_settings"
+    },
+    {
+      "label": "BaseSettings",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "basesettings",
+      "id": "basesettings"
+    },
+    {
+      "label": "database.py",
+      "file_type": "code",
+      "source_file": "src/database.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "database.py",
+      "id": "src_database"
+    },
+    {
+      "label": "get_connection()",
+      "file_type": "code",
+      "source_file": "src/database.py",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "get_connection()",
+      "id": "src_database_get_connection"
+    },
+    {
+      "label": "Connection",
+      "file_type": "code",
+      "source_file": "src/database.py",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "connection",
+      "id": "connection"
+    },
+    {
+      "label": "insert_chunk()",
+      "file_type": "code",
+      "source_file": "src/database.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "insert_chunk()",
+      "id": "src_database_insert_chunk"
+    },
+    {
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "src/database.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "any",
+      "id": "any"
+    },
+    {
+      "label": "document.py",
+      "file_type": "code",
+      "source_file": "src/document.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "document.py",
+      "id": "src_document"
+    },
+    {
+      "label": "convert()",
+      "file_type": "code",
+      "source_file": "src/document.py",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "convert()",
+      "id": "src_document_convert"
+    },
+    {
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "src/document.py",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "path",
+      "id": "path"
+    },
+    {
+      "label": "DoclingDocument",
+      "file_type": "code",
+      "source_file": "src/document.py",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "doclingdocument",
+      "id": "src_document_py_doclingdocument"
+    },
+    {
+      "label": "embeddings.py",
+      "file_type": "code",
+      "source_file": "src/embeddings.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "embeddings.py",
+      "id": "src_embeddings"
+    },
+    {
+      "label": "create_embedding()",
+      "file_type": "code",
+      "source_file": "src/embeddings.py",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "create_embedding()",
+      "id": "src_embeddings_create_embedding"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "src/main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "main.py",
+      "id": "src_main"
+    },
+    {
+      "label": "_print_preview()",
+      "file_type": "code",
+      "source_file": "src/main.py",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "_print_preview()",
+      "id": "src_main_print_preview"
+    },
+    {
+      "label": "Chunk",
+      "file_type": "code",
+      "source_file": "src/main.py",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "chunk",
+      "id": "chunk"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "src/main.py",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "main()",
+      "id": "src_main_main"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker",
+      "target": "src_chunker_build_chunker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker",
+      "target": "src_chunker_chunk"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker",
+      "target": "src_chunker_chunk_document"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker",
+      "target": "src_chunker_page_numbers"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker",
+      "target": "src_config"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_chunker"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/main.py",
+      "source_location": "L5",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "chunk",
+      "target": "src_chunker_chunk"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/chunker.py",
+      "source_location": "L8",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "src_chunker_chunk",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker_chunk_document",
+      "target": "src_chunker_chunk"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_chunker_chunk"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker_build_chunker",
+      "target": "hybridchunker"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker_chunk_document",
+      "target": "src_chunker_build_chunker"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/chunker.py",
+      "source_location": "L8",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "hybridchunker",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker_chunk_document",
+      "target": "src_chunker_page_numbers"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker_page_numbers",
+      "target": "docchunk"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/chunker.py",
+      "source_location": "L8",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "docchunk",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/chunker.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_chunker_chunk_document",
+      "target": "src_chunker_py_doclingdocument"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_chunker_chunk_document"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_main",
+      "target": "src_chunker_chunk_document"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/chunker.py",
+      "source_location": "L8",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "src_chunker_py_doclingdocument",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/config.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_config",
+      "target": "src_config_settings"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/database.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_database",
+      "target": "src_config"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/embeddings.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_embeddings",
+      "target": "src_config"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "src/config.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_config_settings",
+      "target": "basesettings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/database.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_database",
+      "target": "src_database_get_connection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/database.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_database",
+      "target": "src_database_insert_chunk"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_database"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/database.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_database_get_connection",
+      "target": "connection"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_database_get_connection"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_main",
+      "target": "src_database_get_connection"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/database.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_database_insert_chunk",
+      "target": "connection"
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "src/database.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_database_insert_chunk",
+      "target": "any"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_database_insert_chunk"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_main",
+      "target": "src_database_insert_chunk"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/document.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_document",
+      "target": "src_document_convert"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_document"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/document.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_document_convert",
+      "target": "path"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/document.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_document_convert",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_document_convert"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_main",
+      "target": "src_document_convert"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/document.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "path",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/document.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "src_document_py_doclingdocument",
+      "target": "src_document_py_doclingdocument"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/embeddings.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_embeddings",
+      "target": "src_embeddings_create_embedding"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_embeddings"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_embeddings_create_embedding"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_main",
+      "target": "src_embeddings_create_embedding"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_main_print_preview"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_main",
+      "target": "src_main_print_preview"
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main_print_preview",
+      "target": "chunk"
+    }
+  ],
+  "hyperedges": []
+}
