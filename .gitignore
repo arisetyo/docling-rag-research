@@ -3,6 +3,9 @@
 .github/
 graphify-out/cache/
 
+samples/
+sample_output/
+
 .DS_Store
 
 .venv/

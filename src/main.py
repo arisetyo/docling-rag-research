@@ -4,7 +4,7 @@ from pathlib import Path
 
 from src.chunker import Chunk, chunk_document
 from src.database import get_connection, insert_chunk
-from src.document import convert
+from src.document import convert, save
 from src.embeddings import create_embedding
 
 
@@ -27,9 +27,11 @@ def main() -> None:
     args = parser.parse_args()
 
     doc = convert(args.pdf_path)
+    doc_path = save(doc, "sample_output", args.pdf_path.stem)
     chunks = list(chunk_document(doc))
 
     print(f"\nDocument: {args.pdf_path.name}")
+    print(f"Saved DoclingDocument to: {doc_path}")
     print(f"\nPages: {doc.num_pages()}")
     print(f"Chunks: {len(chunks)}")
 
