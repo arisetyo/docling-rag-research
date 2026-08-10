@@ -21,6 +21,7 @@ def insert_chunk(
     metadata: dict[str, Any],
     embedding: list[float],
 ) -> None:
+    """Insert a chunk into the PostgreSQL database."""
     with conn.cursor() as cur:
         cur.execute(
             """

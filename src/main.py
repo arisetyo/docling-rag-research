@@ -9,6 +9,9 @@ from src.embeddings import create_embedding
 
 
 def _print_preview(chunk: Chunk, embedding: list[float] | None) -> None:
+    """
+    Print a preview of the chunk's content, page numbers, token count, and embedding dimensions.
+    """
     print(f"\nChunk #{chunk.index + 1}")
     print("─" * 40)
     print(f"Page(s): {', '.join(str(p) for p in chunk.page_numbers) or 'n/a'}")
@@ -20,6 +23,10 @@ def _print_preview(chunk: Chunk, embedding: list[float] | None) -> None:
 
 
 def main() -> None:
+    """
+    Main function to convert a PDF document, chunk it, create embeddings for each chunk,
+    and store the chunks and embeddings in a PostgreSQL database.
+    """
     parser = argparse.ArgumentParser(description="Docling + HybridChunker RAG experiment")
     parser.add_argument("pdf_path", type=Path)
     parser.add_argument("--preview", type=int, default=0, metavar="N")

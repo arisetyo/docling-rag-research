@@ -17,4 +17,5 @@ _embeddings = OpenAIEmbeddings(
 
 
 def create_embedding(text: str) -> list[float]:
+    """Create an embedding for the given text using the OpenAI embeddings model."""
     return _embeddings.embed_query(text)
