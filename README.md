@@ -2,6 +2,8 @@
 
 ## About
 
+PR test
+
 This is a CLI Python application to research on chunking in a RAG pipeline using [Docling](https://github.com/docling-project/docling).
 
 Pipeline: PDF → Docling → `DoclingDocument` → `HybridChunker` → contextualized chunks → OpenAI embeddings (via LangChain) → PostgreSQL + pgvector.
